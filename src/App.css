@@ -1,38 +1,60 @@
-.App {
-  text-align: center;
+.App{
+  border: 2px solid black;
+}
+.br{
+  width: 60%;
+  margin-top: 50px;
+  margin-left: 50px;
+  border-top: 2px solid rgb(9, 9, 9);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+  margin-left: 50px;
+  margin-right: 20px;
+}
+.container p1{
+  color: green;
+  font-weight: bold;
+}
+.container p2{
+    color: rgb(26, 131, 250);
+    font-weight: bold;
+    display: block;
+}
+.address{
+  width: 30%;
+  margin-top: 20px;
+}
+.address p{
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.skills{
+    margin-top: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+ .experience p{
+  margin-top: 30px;
+  color: green;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+.education p{
+  color: green;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.experience-2{
+  margin-top: 20px;
+}
+
+.internet{
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+.internet p,p1{
+    margin: 0;
 }
